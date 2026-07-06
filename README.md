@@ -3,7 +3,7 @@
 ## About Me 😄
 
 - 🎓 Mathematics & Computer Science @ University of Oxford
-- 💻 Python • C++ • C • Scala • Haskell 
+- 💻 Python, C++, C, Scala, Haskell 
 - 🍳 Love to cook
 - 💪 Avid gym goer
 

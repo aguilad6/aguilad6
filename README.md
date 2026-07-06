@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hello! 👋
 
-<!--
-**aguilad6/aguilad6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me 😄
 
-Here are some ideas to get you started:
+- 🎓 Mathematics & Computer Science @ University of Oxford
+- 💻 Python • C++ • C • Scala • Haskell 
+- 🍳 Love to cook
+- 💪 Avid gym goer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Past & Present 💼
+
+- AI Model Development Intern @ Legal Pythia
+- Product Engineering Intern @ Samsung
+- JPMorgan Spring Into Software Engineering
+- British Education Awards Finalist (2024)
+
+---
+
+## Sidequests 🧭
+
+- 🏆 JPMorgan Code for Good Hackathon Runner Up
+- 📈 QRT Trading Academy Finalist
+
+---
+
+## Working On... 👀
+
+- ⚙️ C++, C & Low-Level Systems Programming
+- ❤️ Making my family proud
